@@ -1,92 +1,38 @@
-<h1 align="center">Hi 👋, my name is Helder Ventura ✨</h1>
-<h3 align="center">I am a Kotlin and Jetpack Compose enthusiast, skilled in mobile and backend app development. Passionate about creating engaging Android applications, I'm always exploring new technologies. I blend interests in afro-latin dances, bonsais, legos, and travel into innovative projects.</h3>
+![The tools have changed. The thinking still matters.](assets/LinkedInProfile.png)
+
+# Hi, I’m Helder
+
+I work on software for field teams at Simply Workflow. I build Android apps with Kotlin and Jetpack Compose, and most of my backend work has been in PHP and Laravel.
+
+“I tapped Save and nothing happened.” The first thing I want to know is whether the request ever left the phone. Once, it didn’t. The bug was in the code that was supposed to show the loading spinner.
+
+## A few things worth a look
+
+- **[TreePoint](https://github.com/hventura/treepoint)** — You can get a GPS fix and still have no mobile signal. I worked on the Android app that lets surveyors record a tree, take photos and sync later. The project page has screenshots. The code is proprietary.
+- **[Runique](https://github.com/hventura/runique/blob/e5afabd5c14d266bb87fecb8384ea26a00cf5a52/core/data/src/main/java/pt/hventura/core/data/run/OfflineFirstRunRepository.kt#L86-L109)** — There’s a `return` I like in this course project. If I record a run offline and delete it before it syncs, why tell the server about it at all?
+- **[ITBio](https://itbio.pt/helder)** — Our Laravel site has two profiles. Whichever one you open, it should remember the language you picked on the home page. A Pest test checks this in English and Portuguese.
+- **[CryptoTracker](https://github.com/hventura/CryptoTracker/blob/044c202b6c4bc2f9c88b6b90189a1963e77fa81b/app/src/main/java/pt/itbio/cryptotracker/core/navigation/AdaptiveCoinListDetailPane.kt#L43-L73)** — On a phone, tap a coin to see its price history. On a tablet, the list stays alongside the chart. Here’s the Compose code for both layouts.
+
+## How I work with coding agents
+
+I often start a debugging session in Codex with “Don’t change anything yet. Show me how this can happen.” Once I can reproduce it, I work through the fix with the agent, review the diff and run the same steps again.
+
+I built a local MCP server in Node.js so I can grant Codex temporary access to a specific SQL Server connection. One test revokes access while the connection is still opening. It checks that the connection closes without sending the query.
+
+---
 
 🌟 My own quote:
-> Be **SOLID**, keep **DRY**, and always **KISS** your bugs goodbye! 
+> Be **SOLID**, keep **DRY**, and always **KISS** your bugs goodbye!
 
+The **KISS** part? In Runique, the [ViewModel](https://github.com/hventura/runique/blob/e5afabd5c14d266bb87fecb8384ea26a00cf5a52/run/presentation/src/main/java/pt/hventura/run/presentation/run_overview/RunOverviewViewModel.kt#L50-L54) calls [`deleteRun(id)`](https://github.com/hventura/runique/blob/e5afabd5c14d266bb87fecb8384ea26a00cf5a52/core/domain/src/main/java/pt/hventura/core/domain/run/RunRepository.kt#L7-L12). It doesn’t need to know whether the run ever made it to the server. That’s the [repository’s job](https://github.com/hventura/runique/blob/e5afabd5c14d266bb87fecb8384ea26a00cf5a52/core/data/src/main/java/pt/hventura/core/data/run/OfflineFirstRunRepository.kt#L86-L109).
 
-- 🛠️ I regularly work with **Android Development + Laravel**
-
-- 👨‍💻 All of my projects are available here in github [https://github.com/hventura?tab=repositories](https://github.com/hventura?tab=repositories)
-
-- 💬 I love to talk about **Kotlin**, **Android**, and **Laravel** and i am always eager to explore innovative approaches and fresh perspectives!
-
-- 📫 You can reach me through **hfs.ventura@gmail.com**
-
-<h3>Connect with me:</h3>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://codepen.io/hventura" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/hventura" height="30" width="40"/></a></td>
-<td align="center" width="96"><a href="https://dev.to/hventura" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="hventura" height="30" width="40"/></a></td>
-<td align="center" width="96"><a href="https://twitter.com/_helderventura_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_helderventura_" height="30" width="40"/></a></td>
-</tr>
-<tr>
-<td align="center" width="96"><a href="https://linkedin.com/in/hventura" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hventura" height="30" width="40"/></a></td>
-<td align="center" width="96"><a href="https://stackoverflow.com/users/8221065" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="8221065" height="30" width="40"/></a></td>
-<td align="center" width="96"><a href="https://fb.com/hfsventura" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hfsventura" height="30" width="40"/></a></td>
-</tr>
-</table>
-<p>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/runique-mobile.png">
+  <img src="assets/runique.png" alt="Runique deletes the run locally. If an upload is pending, it removes the queue entry and returns. Otherwise, it asks the server to delete the run." width="100%">
+</picture>
 
 ---
-<h3>Languages, Frameworks (&& Markdown):</h3>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://developer.android.com/jetpack/compose" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/android/android-icon.svg" alt="jetpack_compose" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a></td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a></td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/1024px-Laravel.svg.png" alt="laravel" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://codeigniter.com" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/></a></td>
-<td align="center" width="96"><a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/></a></td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a></td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://en.wikipedia.org/wiki/Markdown" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/1920px-Markdown-mark.svg.png" alt="markdown" width="40" height="40"/></a></td>
-</tr>
-</table>
 
-<h3>And Tools i am familiar with:</h3>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://www.jetbrains.com/phpstorm/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/PhpStorm_Icon.svg/1024px-PhpStorm_Icon.svg.png" alt="Jetbrains_phpStorm" width="40" height="40"/></a></td>
-<td align="center" width="96"><a href="https://www.jetbrains.com/datagrip/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/DataGrip.svg" alt="Jetbrains_dataGrip" width="40" height="40"/></a></td>
-<td align="center" width="96"><a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/1024px-IntelliJ_IDEA_Icon.svg.png" alt="Jetbrains_intelliJ_IDEA" width="40" height="40"/></a></td>
-<td align="center" width="96"><a href="https://developer.android.com/studio?hl=pt-br" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Android_Studio_Logo_%282023%29.svg/1024px-Android_Studio_Logo_%282023%29.svg.png" alt="Jetbrains_android_studio" width="40" height="40"/></a></td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="96"><a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1024px-Adobe_XD_CC_icon.svg.png" alt="xd" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/1024px-Adobe_Photoshop_CC_icon.svg.png" alt="photoshop" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/1024px-Adobe_Premiere_Pro_CC_icon.svg.png" alt="illustrator" width="40" height="40"/> </a></td>
-<td align="center" width="96"><a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a></td>
-</tr>
-</table>
+I used to work in radio and TV studios. Programming was my hobby. It became my job in 2018 and somehow it’s still my hobby.
 
----
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=hventura&show_icons=true&locale=en&layout=compact" alt="hventura" /></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=hventura&show_icons=true&locale=en" alt="hventura" /></p>
+[LinkedIn](https://www.linkedin.com/in/hventura/) · [My website](https://itbio.pt/helder)
